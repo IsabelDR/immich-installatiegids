@@ -11,6 +11,7 @@ De gids behandelt:
 - Immich installeren en configureren
 - Back-ups opzetten (en testen!)
 - Onderhoud en updates, veilig en stap voor stap
+- Foto's importeren (bv. uit Google Photos)
 - Externe toegang via een VPN (WireGuard)
 - Bereikbaarheid van buitenaf regelen (via DDNS)
 
