@@ -1,6 +1,7 @@
 # Jouw Immich
 
 Lees of download de gids: [de gids (pdf)](Immich-server-installatiegids.pdf)
+
 Een Nederlandstalige gids voor je eigen Immich-fotoserver: van a tot z,
 zelf gebouwd en zelf beheerd. Van het voorbereiden van je hardware tot
 het afwerken van je back-upstrategie en je beveiligde toegang van
