@@ -1,5 +1,8 @@
 # Jouw Immich
 
+**Versie:** deze gids (v1.0) beschrijft Immich v3.3.5.
+Immich v4.0.0 verscheen op 18 december 2026. Je kan zonder probleem met v3.3.5 beginnen en later overschakelen naar v4. Een bijgewerkte gids (v1.1) volgt nog.
+
 Lees of download de gids: [de gids (pdf)](Immich-server-installatiegids.pdf)
 
 Een Nederlandstalige gids voor je eigen Immich-fotoserver: van a tot z,
