@@ -1,6 +1,6 @@
 # Jouw Immich
 
-**Versie:** deze gids (v1.1) beschrijft Immich v4.0.1.
+**Versie:** deze gids (v1.1.1) beschrijft Immich v4.0.1.
 
 Lees of download de gids: [de gids (pdf)](Immich-server-installatiegids-v1.1.1.pdf)
 
