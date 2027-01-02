@@ -1,8 +1,8 @@
 # Jouw Immich
 
-**Versie:** deze gids (v1.1.1) beschrijft Immich v4.0.1.
+**Versie:** deze gids (v1.1.2) beschrijft Immich v4.0.1.
 
-Lees of download de gids: [de gids (pdf)](Immich-server-installatiegids-v1.1.1.pdf)
+Lees of download de gids: [de gids (pdf)](Immich-server-installatiegids-v1.1.2.pdf)
 
 Een Nederlandstalige gids voor je eigen Immich-fotoserver: van a tot z,
 zelf gebouwd en zelf beheerd. Van het voorbereiden van je hardware tot
